@@ -29,7 +29,7 @@ namespace App.Controllers
             if (!result.IsSuccess)
                 return Conflict(new { message = result.Error }); 
 
-            SetRefreshTokenCookie(result.Value!.AccessToken, result.Value.RefreshToken.ExpiresAt);
+            SetRefreshTokenCookie(result.Value!.RefreshToken.Token, result.Value.RefreshToken.ExpiresAt);
 
             return Ok(new
             {
