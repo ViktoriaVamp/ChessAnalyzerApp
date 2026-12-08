@@ -45,6 +45,7 @@ builder.Services.AddScoped<IAuthService, AuthService>();
 builder.Services.AddScoped<IUserService, UserService>();
 builder.Services.AddScoped<IStockFishService,StockfishService>();
 builder.Services.AddScoped<StockfishAnalysisService>();
+builder.Services.AddScoped<AdminService>();
 
 
 builder.Services.AddAuthentication(options =>
